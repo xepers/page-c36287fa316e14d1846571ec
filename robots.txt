@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.filemakershanghai.cn/sitemap.xml
